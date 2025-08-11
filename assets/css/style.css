@@ -1,0 +1,534 @@
+/*Geral*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat";
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-image: url(../img/flat-mountains.svg);
+    background-size: cover;
+    background-position: center center;
+}
+
+#voltaPraCima{
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background-color: #3a241a;
+    color: #e49d13;
+    height: 3rem;
+    width: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 24px;
+    text-decoration: none;
+    transform: rotate(-45deg);
+    border: 1.5px solid #e49d13;
+}
+
+/*Barra de menu*/
+#barraDeMenu{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    background-color: #3a241a;
+    padding: 0.5rem;
+    position: fixed;
+    z-index: 1;
+}
+#barraDeMenu figure img{
+    width: 5rem;
+    margin-left: 1.5rem;
+}
+
+#barraDeMenu nav{
+    display: flex;
+    align-items: center;
+}
+
+#barraDeMenu nav a{
+    margin-right: 2rem;
+    text-decoration: none;
+    color: #448b25;
+}
+
+#barraDeMenu nav a:hover{
+    color: #e49d13;
+}
+
+#menu-espaço{
+    height: 4rem;
+    width: 100%;
+}
+/*Capa*/
+#capa{
+    width: 100%;
+    background-image: url(../img/Camping\ Place\ bg.png);
+    background-position: center center;
+    background-size: cover;
+    height: 38rem;
+    display: flex;
+    align-items: center;
+}
+
+#capa h1{
+    font-size: 72px;
+    color: #e49d13;
+    text-align: center;
+    margin: 3rem;
+}
+
+#capa img{
+    margin: 3rem;
+}
+
+/*Sobre o Camping*/
+#sobre{
+    width: 100%;
+    height: 33.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 4rem auto 4rem;
+    padding: 4rem auto;
+}
+
+#sobreDescrição{
+    margin-left: 8rem;
+}
+
+#sobreDescrição h2{
+    font-size: 48px;
+    margin-bottom: 2rem;
+}
+
+#sobreDescrição p{
+    font-size: 18px;
+}
+
+#sobreDescrição{
+    color: #3a241a;
+}
+
+#sobre img{
+    width: 22rem;
+    height: 22rem;
+    margin: 8rem 10rem 6rem;
+    transition: all 300ms ease-in-out;
+}
+
+#sobre img:hover{
+    transform: scale(1.1);
+}
+
+/*Trekking*/
+#trekking{
+    width: 100%;
+    height: 38rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #3a241a;
+}
+
+#trekking img{
+    width: 22rem;
+    height: 22rem;
+    margin: 8rem 10rem 6rem;
+    transition: all 300ms ease-in-out;
+}
+
+#trekkingDescrição{
+    margin-right: 8rem;
+}
+
+#trekkingDescrição h2{
+    font-size: 48px;
+    margin-bottom: 2rem;
+}
+
+#trekkingDescrição p{
+    font-size: 18px;
+}
+
+#trekkingDescrição{
+    color: #448b25;
+}
+
+#trekking img{
+    width: 22rem;
+    height: 22rem;
+    margin: 8rem 10rem 6rem;
+    transition: all 300ms ease-in-out;
+}
+
+#trekking img:hover{
+    transform: scale(1.1);
+}
+
+/*Camping*/
+#camping{
+    width: 100%;
+    height: 36.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#campingDescrição{
+    margin-left: 8rem;
+}
+
+#campingDescrição h2{
+    font-size: 48px;
+    margin-bottom: 2rem;
+}
+
+#campingDescrição p{
+    font-size: 18px;
+}
+
+#campingDescrição{
+    color: #3a241a;
+}
+
+#camping img{
+    width: 22rem;
+    height: 22rem;
+    margin: 8rem 10rem 6rem;
+    transition: all 300ms ease-in-out;
+}
+
+#camping img:hover{
+    transform: scale(1.1);
+}
+
+/*Valores*/
+#valores{
+    width: 100%;
+    height: 38rem;
+    background-color: #3a241a;
+    margin-top: 2rem;
+    color: #e49d13;
+}
+
+#valoresDescrição{
+    text-align: center;
+    padding-top: 4rem;
+    padding-bottom: 6rem;
+}
+
+#valoresDescrição h2{
+    font-size: 48px;
+    margin-bottom: 1rem;
+}
+
+#valoresDescrição p{
+    font-size: 18px;
+    margin: auto 15rem;
+}
+
+#valoresImg{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: -3rem;
+}
+
+.planos img{
+    width: 15rem;
+    height: 15rem;
+    transition: all 300ms ease-in-out;
+    margin-bottom: 1rem;
+}
+
+.planos img:hover{
+    transform: scale(1.1);
+}
+
+.planos p{
+    margin: auto 4rem;
+}
+
+/*Tour*/
+#tour{
+    width: 100%;
+    height: 38rem;
+    padding-top: 2rem;
+    background-color: #e49d13;
+    color: #3a241a;
+}
+
+#tourDescrição{
+    text-align: center;
+    padding-top: 1rem;
+    padding-bottom: 4rem;
+}
+
+#tourDescrição h2{
+    padding: 2rem;
+    font-size: 48px;
+}
+
+#tourDescrição p{
+    font-size: 24px;
+}
+
+#form{
+    width: 80%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 3rem;
+}
+
+#form p{
+    padding: 0.2rem;
+    font-size: 18px;
+}
+
+#form p input{
+    padding: 0.3rem;
+    border: none;
+    border-radius: 1rem;
+}
+
+#nome,
+#email,
+#telefone,
+#data{
+    width: 100%;
+}
+
+.btn{
+    padding: 1rem;
+    width: 10rem;
+}
+
+.btn:hover{
+    background-color: #448b25;
+    cursor: pointer;
+}
+
+#duvidas{
+    width: 100%;
+    height: 4rem;
+    border: none;
+    border-radius: 0.5rem;
+}
+
+/*footer*/
+#footer{
+    background-color: #3a241a;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+#footer p a{
+    text-decoration: none;
+    color: #448b25;
+}
+
+#footer p a:hover{
+    color: #e49d13;
+}
+
+#fechaMenu{
+    display: none;
+}
+
+/*MOBILE*/
+@media (max-width:800px){
+/*Barra de menu*/
+#barraDeMenu{
+    display: none;
+}
+
+#barraDeMenu, #barraDeMenu nav{
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#barraDeMenu{
+    padding-top: 8rem;
+    height: 100vh;
+}
+
+#barraDeMenu figure img{
+    margin-right: 4rem;
+    padding-bottom: 2.5rem;
+}
+
+#barraDeMenu nav, #barraDeMenu figure{
+    margin-left: 2rem;
+}
+ 
+#barraDeMenu nav a{
+    padding-bottom: 2.5rem;
+}
+
+#menu-espaço{
+    display: none;
+}
+
+#fechaMenu{
+    position: fixed;
+    z-index: 2;
+    top: 0;
+    left: 0;
+}
+
+#fechaMenuLabel::after{
+    content: "≡";
+    position: fixed;
+    z-index: 2;
+    top: 2rem;
+    right: 2rem;
+    background-color: #3a241a;
+    color: #e49d13;
+    font-size: 2.5rem;
+    line-height: 3rem;
+    width: 3rem;
+    text-align: center;
+    cursor: pointer;
+}
+
+#fechaMenu:checked~#barraDeMenu{
+    display: block;
+}
+
+#fechaMenu:checked~#fechaMenuLabel::after{
+    content: "×";
+}
+
+/*Capa*/
+#capa{
+    display: grid;
+    align-content: center;
+    height: 38rem;
+}
+
+#capa h1{
+    font-size: 36px;
+}
+
+#capa img{
+    margin: -4rem 5rem;
+    width: 20rem;
+    height: 20rem;
+}
+
+/*Sobre o Camping*/
+#sobre{
+    margin: 1rem auto 4rem;
+}
+
+#sobreDescrição{
+    margin: 2rem;
+    padding-top: 5rem;
+}
+
+#sobre img{
+    display: none;
+}
+
+/*Trekking*/
+#trekking{
+    margin: 1rem auto 4rem;
+}
+
+#trekkingDescrição{
+    margin: 2rem;
+    padding-top: 0rem;
+}
+
+#trekking img{
+    display: none;
+}
+
+/*Camping*/
+#camping{
+    margin: 1rem auto 4rem;
+}
+
+#campingDescrição{
+    margin: 2rem;
+}
+
+#camping img{
+    display: none;
+}
+
+/*Valores*/
+#valores{
+    margin: 1rem auto 4rem;
+    height: 80rem;
+}
+
+#valoresDescrição{
+    margin: 2rem;
+}
+
+#valoresDescrição p{
+    margin: auto 2rem;
+}
+
+#valoresImg{
+    grid-template-columns: repeat(1, 1fr);
+    margin-top: -6rem;
+}
+
+.planos img{
+    width: 12rem;
+    height: 12rem;
+}
+
+.planos{
+    padding-bottom: 2rem;
+}
+
+/*Tour*/
+#tour{
+    height: 56rem;
+    margin-top: -4rem;
+}
+
+#tourDescrição{
+    margin: 2rem;
+    padding-bottom: 2rem;
+}
+
+#tourDescrição h2{
+    padding: 1rem;
+}
+
+#form{
+    grid-template-columns: repeat(1,1fr);
+    margin-top: -2rem;
+}
+
+#form p{
+    padding: 0.5rem;
+}
+
+.btn{
+    margin-left: 1rem;
+}
+}

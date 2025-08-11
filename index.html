@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camping Place</title>
+    <link rel="icon" type="icon" href="./assets/img/camping place favicon.png">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <input id="fechaMenu" type="checkbox" aria-label="Close" role="button">
+    <label id="fechaMenuLabel" for="fechaMenu" title="fechar Menu"></label>
+    <div id="barraDeMenu" onclick="getElementById('fechaMenu').checked = false;">
+        <figure>
+            <a href="#capa"><img src="./assets/img/logo.png"></a>
+        </figure>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#trekking">Trekking</a>
+            <a href="#camping">Camping</a>
+            <a href="#valores">Valores</a>
+            <a href="#tour">Faça um Tour</a>
+        </nav>
+    </div>
+    <div id="menu-espaço"></div>
+    <div id="capa">
+        <div>
+            <h1>Seja bem-vindo ao nosso Espaço de Camping</h1>
+        </div>
+        <div>
+            <img src="./assets/img/logo grande.png" alt="logo">
+        </div>
+    </div>
+    <div id="sobre">
+        <div id="sobreDescrição">
+            <h2>Sobre o Camping</h2>
+            <p>O Camping Place, localizado na deslumbrante Serra da Baitaca, no Paraná, oferece uma experiência única de conexão com a natureza. Cercado por mata atlântica preservada, o local conta com área plana para barracas, fogueira comunitária e vista espetacular do céu estrelado. Ideal para aventureiros e amantes de trilhas como a do Itupava, o camping combina rusticidade com aconchego, proporcionando noites tranquilas sob a luz das estrelas e o som suave da floresta.</p>
+        </div>
+        <div>
+            <img src="./assets/img/Camping dia.png" alt="Camping Place durante o dia">
+        </div>
+    </div>
+    <div id="trekking">
+        <div>
+            <img src="./assets/img/Trekking.png" alt="Trekking no Camping Place">
+        </div>
+        <div id="trekkingDescrição">
+            <h2>Trekking</h2>
+            <p>O trekking no Camping Place, na Serra da Baitaca, é uma experiência imersiva pela exuberante mata atlântica do Paraná. As trilhas variam de trechos leves a desafiadores, passando por riachos, mirantes naturais e vegetação densa. Ideal para quem busca aventura e contemplação, o percurso oferece vistas deslumbrantes da serra, além de momentos de silêncio e conexão profunda com a natureza. Um convite perfeito para renovar corpo e mente em meio às montanhas.</p>
+        </div>
+    </div>
+    <div id="camping">
+        <div id="campingDescrição">
+            <h2>Camping</h2>
+            <p>O Camping Place oferece uma estrutura versátil para campistas de todos os níveis, com espaços que variam desde áreas simples para barracas individuais até zonas maiores para grupos. Além da hospedagem ao ar livre, o camping promove workshops de sobrevivencialismo, onde os visitantes aprendem técnicas práticas como montagem de abrigos, orientação, uso de ferramentas e preparo de alimentos em situações extremas. É o destino ideal para quem busca vivência real de natureza, aprendizado e autonomia.</p>
+        </div>
+        <div>
+            <img src="./assets/img/Camping.png" alt="Camping no Camping Place">
+        </div>
+    </div>
+    <div id="valores">
+        <div id="valoresDescrição">
+            <h2>Valores</h2>
+            <p>Aqui você encontra os valores das principais experiências e aventuras oferecidas no Camping Place. Escolha a atividade que combina com seu estilo e viva momentos inesquecíveis na serra:</p>
+        </div>
+        <div id="valoresImg">
+            <div class="planos">
+                <img src="./assets/img/Trekking.png" alt="Plano Trekking">
+                <h3>Trekking</h3>
+                <p>Trilhas com guia especializado</p>
+                <h4>Valor: R$60,00 por Pessoa</h4>
+            </div>
+            <div class="planos">
+                <img src="./assets/img/Camping.png" alt="Plano Camping">
+                <h3>Camping</h3>
+                <p>Camping com barracas e fogueira</p>
+                <h4>Valor: R$70,00 por Pessoa</h4>
+            </div>
+            <div class="planos">
+                <img src="./assets/img/Workshop.png" alt="Plano Completo">
+                <h3>Camping + Trekking</h3>
+                <p>Trekking, Camping e Workshop de sobrevivencialismo</p>
+                <h4>Valor: R$150,00 por Pessoa</h4>
+            </div>
+        </div>
+    </div>
+    <div id="tour">
+        <div id="tourDescrição">
+            <h2>Faça um Tour</h2>
+            <p>Agende uma visita e desbrave a Serra da Baitaca em uma aventura!</p>
+        </div>
+        <form id="form" action="#" method="get" target="_blank" autocomplete="off">
+
+            <p>Digite seu nome:</p>
+            <p>
+                <input type="text" name="nome" id="nome" placeholder="Nome completo">
+            </p>
+
+            <p>De qual aventura deseja participar?</p>
+            <p>
+                <input type="radio" name="aventura">
+                <label for="Trekking">Trekking</label>
+                <input type="radio" name="aventura">
+                <label for="Camping">Camping</label>
+                <input type="radio" name="aventura">
+                <label for="Trekking+Camping">Trekking + Camping</label>
+            </p>
+
+            <p>Marque o dia planejado para a aventura:</p>
+            <p>
+                <input type="datetime-local" id="data" name="dataHora" value="2025-07-00T11:00" required>
+            </p>
+
+            <p>Digite aqui seu melhor e-mail:</p>
+            <p>
+                <input type="email" name="email" id="email" placeholder="seuemail@email.com" required>
+            </p>
+
+            <p>Digite aqui seu numero de telefone:</p>
+            <p>
+                <input type="text" name="telefone" id="telefone" placeholder="(**) * **** - ****" required>
+            </p>
+
+            <p>Tire suas Duvidas!</p>
+            <p>
+                <textarea name="duvidas" id="duvidas" placeholder=" Digite aqui!"></textarea>
+            </p>
+
+            <p id="btns">
+                <input type="reset" value="Limpar" class="btn">
+                <input type="submit" value="Enviar" class="btn">
+            </p>
+
+        </form>
+        <footer id="footer">
+            <p><a target="_blank" href="#"> Feito com esforço ☻ por Leo Ribeiro</a></p>
+        </footer>
+
+        <a id="voltaPraCima" href="#">↻</a>
+    </div>
+</body>
+</html>
